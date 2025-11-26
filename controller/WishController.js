@@ -1,4 +1,4 @@
-const Wishlist = require("../models/Wishlist");
+const Wishlist = require("../models/WishList");
 
 // ✅ Add a book to wishlist
 const add = async (req, res) => {
